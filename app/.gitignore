@@ -1,0 +1,5 @@
+/build
+/src/main/java/insa/eda/services/
+/src/main/java/insa/eda/navigation/NavigationManager.kt
+google-services.json
+google-services 2.json
